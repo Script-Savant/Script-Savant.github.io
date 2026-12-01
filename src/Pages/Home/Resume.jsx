@@ -46,7 +46,7 @@ const Resume = () => {
                             <div className="resume-item shadow-sm p-4 mb-4 resume-card rounded">
                                 <h4 className="fw-bold">Master of Science in Financial Engineering</h4>
                                 <h5>In Progress (Expected 2028)</h5>
-                                <p><em>WorldQuant University</em></p>
+                                <p><em>Worldquant University</em></p>
                             </div>
                             <div className="resume-item shadow-sm p-4 mb-4 resume-card rounded">
                                 <h4 className="fw-bold">Bachelor of Science in Applied Computer Science</h4>
